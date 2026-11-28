@@ -1661,6 +1661,184 @@
      "disq": 0
     }
    ]
+  },
+  {
+   "nr": "400052",
+   "datum": "28.11.26",
+   "iso": "2026-11-28",
+   "gegner": "TV Weingarten Handball",
+   "heim": true,
+   "f": 30,
+   "a": 28,
+   "zuschauer": "80",
+   "seg_f": [
+    5,
+    4,
+    5,
+    7,
+    4,
+    5
+   ],
+   "seg_a": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    8
+   ],
+   "team": {
+    "s7": 1,
+    "v7": 3,
+    "z": 4,
+    "ver": 1,
+    "os7": 8,
+    "ov7": 8,
+    "oz": 5
+   },
+   "nn": 0,
+   "spieler": [
+    {
+     "name": "Ronald Steppan",
+     "nr": 1,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Simon Stausberg",
+     "nr": 6,
+     "t": 2,
+     "s7": 1,
+     "v7": 1,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Alexander Haller",
+     "nr": 7,
+     "t": 1,
+     "s7": 0,
+     "v7": 1,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Norbert Knechtel",
+     "nr": 8,
+     "t": 1,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Ben Tränkle",
+     "nr": 15,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 1,
+     "disq": 0
+    },
+    {
+     "name": "Christoph Grübel",
+     "nr": 22,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Maik Grote",
+     "nr": 23,
+     "t": 9,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Jakob Holl",
+     "nr": 31,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 1,
+     "disq": 0
+    },
+    {
+     "name": "Moritz Pieper",
+     "nr": 32,
+     "t": 8,
+     "s7": 0,
+     "v7": 1,
+     "ver": 0,
+     "z": 2,
+     "disq": 0
+    },
+    {
+     "name": "Jonas Weiher",
+     "nr": 41,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Lukas Miller",
+     "nr": 66,
+     "t": 3,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Paul Kobelke",
+     "nr": 71,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Benedikt Hecht",
+     "nr": 77,
+     "t": 1,
+     "s7": 0,
+     "v7": 0,
+     "ver": 1,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Johannes Brombeis",
+     "nr": 89,
+     "t": 5,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    }
+   ]
   }
  ]
 }
