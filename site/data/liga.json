@@ -1,8 +1,8 @@
 {
  "liga": "Männer Bezirksoberliga",
  "staffel": "Männer Bezirksoberliga - Hallenrunde 2026/2027",
- "stand_quelle": "Letzte Änderung: Sa, 28.11.2026, 21:14h",
- "abgerufen": "2026-11-28T21:37+00:00",
+ "stand_quelle": "Letzte Änderung: So, 29.11.2026, 18:33h",
+ "abgerufen": "2026-11-30T03:05+00:00",
  "tabelle": [
   {
    "pl": 1,
@@ -18,6 +18,18 @@
   },
   {
    "pl": 2,
+   "team": "TSG Söflingen 2",
+   "sp": 10,
+   "s": 7,
+   "u": 0,
+   "n": 3,
+   "tf": 344,
+   "ta": 302,
+   "pp": 14,
+   "pm": 6
+  },
+  {
+   "pl": 3,
    "team": "HC Hohenems",
    "sp": 9,
    "s": 6,
@@ -25,18 +37,6 @@
    "n": 3,
    "tf": 252,
    "ta": 246,
-   "pp": 12,
-   "pm": 6
-  },
-  {
-   "pl": 3,
-   "team": "TSG Söflingen 2",
-   "sp": 9,
-   "s": 6,
-   "u": 0,
-   "n": 3,
-   "tf": 302,
-   "ta": 265,
    "pp": 12,
    "pm": 6
   },
@@ -78,6 +78,18 @@
   },
   {
    "pl": 7,
+   "team": "HSG Langenau/Elchingen 2",
+   "sp": 10,
+   "s": 5,
+   "u": 0,
+   "n": 5,
+   "tf": 263,
+   "ta": 252,
+   "pp": 10,
+   "pm": 10
+  },
+  {
+   "pl": 8,
    "team": "TV Gerhausen 1900 2",
    "sp": 11,
    "s": 4,
@@ -89,31 +101,19 @@
    "pm": 12
   },
   {
-   "pl": 8,
-   "team": "HSG Langenau/Elchingen 2",
-   "sp": 9,
-   "s": 4,
-   "u": 0,
-   "n": 5,
-   "tf": 229,
-   "ta": 223,
-   "pp": 8,
-   "pm": 10
-  },
-  {
    "pl": 9,
    "team": "TS Dornbirn",
-   "sp": 8,
+   "sp": 9,
    "s": 3,
    "u": 0,
-   "n": 5,
-   "tf": 258,
-   "ta": 269,
+   "n": 6,
+   "tf": 287,
+   "ta": 303,
    "pp": 6,
-   "pm": 10
+   "pm": 12
   },
   {
-   "pl": 10,
+   "pl": null,
    "team": "TSB 1847 Ravensburg",
    "sp": 9,
    "s": 3,
@@ -127,14 +127,14 @@
   {
    "pl": 11,
    "team": "SC Lehr",
-   "sp": 8,
+   "sp": 9,
    "s": 2,
    "u": 0,
-   "n": 6,
-   "tf": 209,
-   "ta": 248,
+   "n": 7,
+   "tf": 246,
+   "ta": 290,
    "pp": 4,
-   "pm": 12
+   "pm": 14
   },
   {
    "pl": 12,
@@ -1325,10 +1325,10 @@
    "zeit": "15:00",
    "heim": "HSG Langenau/Elchingen 2",
    "gast": "TS Dornbirn",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 34,
+   "tg": 29,
+   "hzh": 14,
+   "hzg": 10,
    "ort": "Elchingen-Unterelchingen",
    "kommentar": ""
   },
@@ -1339,10 +1339,10 @@
    "zeit": "17:00",
    "heim": "SC Lehr",
    "gast": "TSG Söflingen 2",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 37,
+   "tg": 42,
+   "hzh": 15,
+   "hzg": 19,
    "ort": "Ulm-Lehr",
    "kommentar": ""
   },
