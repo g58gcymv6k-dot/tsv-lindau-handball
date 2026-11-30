@@ -3,6 +3,9 @@
 und schreibt site/data/spieler.json neu.
 
 Aufruf:  python3 scripts/bericht_auswerten.py ordner_mit_pdfs [weitere.pdf ...]
+         python3 scripts/bericht_auswerten.py --ablegen berichte/
+           (zusätzlich: PDFs im Ordner berichte/ werden in JJJJ-MM-TT_Spielnummer.pdf
+            umbenannt; eine Kopie desselben Spiels ersetzt die vorhandene Datei)
 Bereits vorhandene Spiele in spieler.json bleiben erhalten; ein Bericht mit
 gleicher Spielnummer ersetzt den alten Eintrag.
 Benötigt: pdftotext (poppler-utils).
@@ -112,6 +115,8 @@ def auswerten(pdf):
 
 
 def main(args):
+    ablegen = '--ablegen' in args
+    args = [a for a in args if a != '--ablegen']
     pdfs = []
     for a in args:
         p = pathlib.Path(a)
@@ -121,6 +126,11 @@ def main(args):
     for pdf in pdfs:
         g, zu, unb = auswerten(pdf)
         alt[g['nr']] = g
+        if ablegen and pdf.parent.resolve() == (ROOT / 'berichte').resolve():
+            ziel = pdf.parent / f"{g['iso']}_{g['nr']}.pdf"
+            if pdf.name != ziel.name:
+                print(f'  Datei {pdf.name} -> {ziel.name}' + (' (ersetzt vorhandene Datei)' if ziel.exists() else ''))
+                pdf.replace(ziel)
         print(f"OK {g['datum']} {'vs.' if g['heim'] else 'bei'} {g['gegner']} {g['f']}:{g['a']}"
               + (f" | N.N.: {', '.join(zu)}" if zu else '') + (f" | NICHT ERKANNT: {unb}" if unb else ''))
     data['spiele'] = sorted(alt.values(), key=lambda g: g['iso'])

@@ -17,6 +17,10 @@ Android: Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzuf
   und mit `scripts/bericht_auswerten.py` ausgewertet (Prüfung: Torsumme = Endstand,
   Spielertore = Mannschaftsliste; „N.N.“ über `site/data/trikotliste.json`).
 - `berichte/` – Archiv der Spielberichte (PDF, Dateiname `JJJJ-MM-TT_Spielnummer.pdf`).
+  **Neuen Bericht hinzufügen:** auf GitHub den Ordner `berichte` öffnen → „Add file“ →
+  „Upload files“ → PDF wählen → „Commit changes“. Der Dateiname ist egal; die Auswertung
+  läuft automatisch, benennt die Datei um und veröffentlicht. Schlägt eine Prüfung fehl,
+  wird nichts veröffentlicht (fehlgeschlagener Lauf unter „Actions“).
   Gesamtprüfung: `python3 scripts/bericht_auswerten.py berichte/` wertet alle neu aus.
 - Manuelles Update: Aktionen → „Update & Veröffentlichen“ → „Run workflow“.
 

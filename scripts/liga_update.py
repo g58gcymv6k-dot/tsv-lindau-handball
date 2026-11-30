@@ -74,6 +74,12 @@ def umwandeln(raw):
                     sp=zahl(s.get('numPlayedGames')), s=zahl(s.get('numWonGames')), u=zahl(s.get('numEqualGames')),
                     n=zahl(s.get('numLostGames')), tf=zahl(s.get('numGoalsShot')), ta=zahl(s.get('numGoalsGot')),
                     pp=zahl(s.get('pointsPlus')), pm=zahl(s.get('pointsMinus'))) for s in c.get('score') or []]
+    # Die Quelle lässt den Platz bei Punktgleichheit leer (geteilter Platz) -> Platz der
+    # Mannschaft davor übernehmen; sonst Platz aus der Reihenfolge.
+    for i, r in enumerate(tabelle):
+        if r['pl'] is None:
+            v = tabelle[i - 1] if i else None
+            r['pl'] = v['pl'] if v and (v['pp'], v['pm']) == (r['pp'], r['pm']) else i + 1
     namen = [r['team'] for r in tabelle]
     spiele, alle, gesehen = [], [], set()
     quellen = list(c.get('games') or []) + list((c.get('futureGames') or {}).get('games') or [])
