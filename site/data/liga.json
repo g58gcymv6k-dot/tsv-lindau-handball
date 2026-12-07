@@ -1,31 +1,31 @@
 {
  "liga": "Männer Bezirksoberliga",
  "staffel": "Männer Bezirksoberliga - Hallenrunde 2026/2027",
- "stand_quelle": "Letzte Änderung: Sa, 05.12.2026, 21:28h",
- "abgerufen": "2026-12-06T02:55+00:00",
+ "stand_quelle": "Letzte Änderung: So, 06.12.2026, 18:26h",
+ "abgerufen": "2026-12-07T02:58+00:00",
  "tabelle": [
   {
    "pl": 1,
    "team": "Bregenz Handball 2",
-   "sp": 9,
+   "sp": 10,
    "s": 9,
    "u": 0,
-   "n": 0,
-   "tf": 305,
-   "ta": 234,
+   "n": 1,
+   "tf": 329,
+   "ta": 264,
    "pp": 18,
-   "pm": 0
+   "pm": 2
   },
   {
    "pl": 2,
    "team": "TSG Söflingen 2",
-   "sp": 10,
-   "s": 7,
+   "sp": 11,
+   "s": 8,
    "u": 0,
    "n": 3,
-   "tf": 344,
-   "ta": 302,
-   "pp": 14,
+   "tf": 374,
+   "ta": 326,
+   "pp": 16,
    "pm": 6
   },
   {
@@ -1409,10 +1409,10 @@
    "zeit": "17:00",
    "heim": "TSG Söflingen 2",
    "gast": "Bregenz Handball 2",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 30,
+   "tg": 24,
+   "hzh": 13,
+   "hzg": 15,
    "ort": "Ulm",
    "kommentar": ""
   },
