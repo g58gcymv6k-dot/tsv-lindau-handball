@@ -1,8 +1,8 @@
 {
  "liga": "Männer Bezirksoberliga",
  "staffel": "Männer Bezirksoberliga - Hallenrunde 2026/2027",
- "stand_quelle": "Letzte Änderung: Sa, 12.12.2026, 20:55h",
- "abgerufen": "2026-12-13T09:24+00:00",
+ "stand_quelle": "Letzte Änderung: So, 13.12.2026, 18:25h",
+ "abgerufen": "2026-12-13T17:41+00:00",
  "tabelle": [
   {
    "pl": 1,
@@ -67,13 +67,13 @@
   {
    "pl": 6,
    "team": "TSV Lindau",
-   "sp": 10,
-   "s": 5,
+   "sp": 11,
+   "s": 6,
    "u": 0,
    "n": 5,
-   "tf": 283,
-   "ta": 275,
-   "pp": 10,
+   "tf": 317,
+   "ta": 308,
+   "pp": 12,
    "pm": 10
   },
   {
@@ -127,14 +127,14 @@
   {
    "pl": 11,
    "team": "SC Lehr",
-   "sp": 10,
+   "sp": 11,
    "s": 2,
    "u": 0,
-   "n": 8,
-   "tf": 273,
-   "ta": 324,
+   "n": 9,
+   "tf": 306,
+   "ta": 358,
    "pp": 4,
-   "pm": 16
+   "pm": 18
   },
   {
    "pl": 12,
@@ -337,16 +337,16 @@
    "zeit": "17:00",
    "heim": "SC Lehr",
    "gast": "TSV Lindau",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 33,
+   "tg": 34,
+   "hzh": 16,
+   "hzg": 18,
    "halle": "Sporthalle Ulm Nord",
    "ort": "Ulm-Lehr",
    "strasse": "Talstraße 51",
    "plz": "89081",
    "kommentar": "",
-   "bericht": ""
+   "bericht": "https://spo.handball4all.de/misc/sboPublicReports.php?sGID=3583005"
   },
   {
    "datum": "19.12.26",
@@ -1465,10 +1465,10 @@
    "zeit": "17:00",
    "heim": "SC Lehr",
    "gast": "TSV Lindau",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 33,
+   "tg": 34,
+   "hzh": 16,
+   "hzg": 18,
    "ort": "Ulm-Lehr",
    "kommentar": ""
   },
