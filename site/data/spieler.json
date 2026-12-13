@@ -1839,6 +1839,154 @@
      "disq": 0
     }
    ]
+  },
+  {
+   "nr": "400062",
+   "datum": "13.12.26",
+   "iso": "2026-12-13",
+   "gegner": "SC Lehr",
+   "heim": false,
+   "f": 34,
+   "a": 33,
+   "zuschauer": "50",
+   "seg_f": [
+    8,
+    5,
+    4,
+    8,
+    3,
+    6
+   ],
+   "seg_a": [
+    6,
+    5,
+    5,
+    4,
+    9,
+    4
+   ],
+   "team": {
+    "s7": 3,
+    "v7": 3,
+    "z": 4,
+    "ver": 1,
+    "os7": 3,
+    "ov7": 4,
+    "oz": 4
+   },
+   "nn": 0,
+   "spieler": [
+    {
+     "name": "Ronald Steppan",
+     "nr": 1,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Sven Grauer",
+     "nr": 6,
+     "t": 1,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Alexander Haller",
+     "nr": 7,
+     "t": 4,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 1,
+     "disq": 0
+    },
+    {
+     "name": "Maximilian Fröhlich",
+     "nr": 9,
+     "t": 1,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Jens Ellermann",
+     "nr": 12,
+     "t": 0,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Maik Grote",
+     "nr": 23,
+     "t": 9,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Moritz Pieper",
+     "nr": 32,
+     "t": 11,
+     "s7": 3,
+     "v7": 3,
+     "ver": 1,
+     "z": 1,
+     "disq": 0
+    },
+    {
+     "name": "Lukas Miller",
+     "nr": 66,
+     "t": 2,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 1,
+     "disq": 0
+    },
+    {
+     "name": "Paul Kobelke",
+     "nr": 71,
+     "t": 2,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Benedikt Hecht",
+     "nr": 77,
+     "t": 1,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 0,
+     "disq": 0
+    },
+    {
+     "name": "Johannes Brombeis",
+     "nr": 89,
+     "t": 3,
+     "s7": 0,
+     "v7": 0,
+     "ver": 0,
+     "z": 1,
+     "disq": 0
+    }
+   ]
   }
  ]
 }
