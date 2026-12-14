@@ -4,6 +4,18 @@
  "ausschliessen": [
   166226
  ],
- "namen": {},
+ "namen": {
+  "166276": "Damen",
+  "166426": "mB-Jugend",
+  "166456": "mC-Jugend",
+  "166541": "gD-Jugend",
+  "167611": "wB-Jugend",
+  "167641": "wC-Jugend",
+  "167676": "wD-Jugend",
+  "168181": "E-Jugend 4+1",
+  "168191": "E-Jugend 6+1",
+  "168216": "F-Jugend",
+  "168221": "Minis"
+ },
  "mannschaften": []
 }

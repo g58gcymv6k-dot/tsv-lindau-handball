@@ -149,9 +149,12 @@ def auswerten(raw, e):
 
 
 def sortier(t):
-    n = (t['liga'] + ' ' + t['name']).lower()
-    jugend = 'jugend' in n or 'junior' in n
-    return (jugend, t['liga'].lower(), len(t['team']), t['name'].lower())
+    """Erwachsene zuerst, dann Jugend nach Altersklasse (A … F, Minis), je Klasse männlich, weiblich, gemischt."""
+    n = t['liga'].lower()
+    m = re.search(r'\b([a-f])-jugend', n)
+    stufe = m.group(1) if m else ('g' if 'mini' in n else '')
+    geschl = next((i for i, w in enumerate(('männl', 'weibl', 'gemischt')) if w in n), 3)
+    return (bool(stufe), stufe, geschl, n, len(t['team']), t['name'].lower())
 
 
 def main():
