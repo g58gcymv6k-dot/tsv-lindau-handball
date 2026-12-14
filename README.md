@@ -22,6 +22,14 @@ Android: Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzuf
   läuft automatisch, benennt die Datei um und veröffentlicht. Schlägt eine Prüfung fehl,
   wird nichts veröffentlicht (fehlgeschlagener Lauf unter „Actions“).
   Gesamtprüfung: `python3 scripts/bericht_auswerten.py berichte/` wertet alle neu aus.
+- `site/data/teams.json` – **weitere Mannschaften** (Damen, Jugend …) für den Reiter „Verein“:
+  nur Tabelle und Spielplan, **keine Spielberichte**. Welche Mannschaften, steht in
+  `mannschaften.json` (Hauptordner). **Mannschaft hinzufügen:** auf bwhv.org unter Ergebnisse → Tabellen
+  die Liga öffnen, Adresse kopieren (enthält `lId=`), in `mannschaften.json` eintragen, z. B.
+  `{"name": "Damen", "link": "https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=216&lId=123456&allGames=1"}`
+  (mehrere Einträge mit Komma trennen). Die Lindauer Mannschaft wird automatisch erkannt; spielen
+  zwei Lindauer Teams in derselben Liga, zusätzlich `"team": "TSV Lindau 2"` angeben.
+  Ohne Eintrag bleibt der Reiter ausgeblendet. Abruf mit `scripts/teams_update.py`.
 - Manuelles Update: Aktionen → „Update & Veröffentlichen“ → „Run workflow“.
 
 Quelle der Daten: handball4all / Spielbetrieb BWHV.

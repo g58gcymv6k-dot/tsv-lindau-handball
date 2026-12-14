@@ -1,0 +1,4 @@
+{
+ "_hinweis": "Weitere Mannschaften für den Reiter 'Verein' (nur Tabelle und Spielplan, keine Spielberichte). Je Mannschaft: name = Anzeigename, link = Liga-Link von bwhv.org (Ergebnisse -> Tabellen, Liga auswählen, Adresse kopieren; enthält lId=...). Gibt es in einer Liga mehrere Lindauer Mannschaften, zusätzlich team = genauer Name wie in der Tabelle. Beispiel: {\"name\": \"Damen\", \"link\": \"https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=216&lId=123456&allGames=1\"}",
+ "mannschaften": []
+}

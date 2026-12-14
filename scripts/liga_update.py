@@ -67,7 +67,8 @@ def zuordnen(name, tabellen_namen):
     return treffer[0] if len(treffer) == 1 else name
 
 
-def umwandeln(raw):
+def umwandeln(raw, team=TEAM):
+    """team: Name der eigenen Mannschaft (Standard TSV Lindau Herren); auch für weitere Mannschaften genutzt."""
     d = raw[0] if isinstance(raw, list) else raw
     head, c = d.get('head') or {}, d.get('content') or {}
     tabelle = [dict(pl=zahl(s.get('tabScore')), team=str(s.get('tabTeamname', '')).strip(),
@@ -103,7 +104,7 @@ def umwandeln(raw):
                          hzg=zahl(g.get('gGuestGoals_1')) if gespielt else None,
                          ort=str(g.get('gGymnasiumTown', '')).strip(),
                          kommentar=str(g.get('gComment', '') or '').strip()))
-        if TEAM not in (h, gu):
+        if team not in (h, gu) and team not in (zuordnen(h, namen), zuordnen(gu, namen)):
             continue
         sgid = zahl(g.get('sGID')) or 0
         spiele.append(dict(datum=datum, iso=iso, tag=str(g.get('gWDay', '')).strip(), zeit=str(g.get('gTime', '')).strip(),

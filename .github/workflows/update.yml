@@ -45,6 +45,12 @@ jobs:
         continue-on-error: ${{ github.event_name == 'push' }}
         run: python3 scripts/liga_update.py
 
+      - name: Weitere Mannschaften (mannschaften.json) von handball4all holen
+        if: steps.zeit.outputs.skip != 'true'
+        # Darf die Herren nie blockieren: bei Fehlern bleiben die alten Daten der betroffenen Liga stehen
+        continue-on-error: true
+        run: python3 scripts/teams_update.py
+
       - name: Spielberichte (PDF) aus berichte/ auswerten
         if: steps.zeit.outputs.skip != 'true'
         # Bei einem Upload (push) soll ein Prüf-Fehler auffallen: Lauf schlägt fehl, nichts wird veröffentlicht.
@@ -59,7 +65,7 @@ jobs:
         run: |
           git config user.name "liga-update"
           git config user.email "liga-update@users.noreply.github.com"
-          git add site/data/liga.json site/data/spieler.json berichte/
+          git add site/data/liga.json site/data/spieler.json site/data/teams.json berichte/
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else
