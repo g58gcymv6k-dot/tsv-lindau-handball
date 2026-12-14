@@ -1,0 +1,10 @@
+name: TEMP Erkundung (wird wieder geloescht)
+on:
+  push:
+    branches: [tmp-erkundung]
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tmp/erkunden.py "cmd=po&og=216" "cmd=po&og=216&p=0" "ca=1&cl=166226&cmd=ps&og=216"
