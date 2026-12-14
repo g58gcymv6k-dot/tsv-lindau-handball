@@ -49,6 +49,9 @@ jobs:
         if: steps.zeit.outputs.skip != 'true'
         # Darf die Herren nie blockieren: bei Fehlern bleiben die alten Daten der betroffenen Liga stehen
         continue-on-error: true
+        env:
+          # Beim manuellen Start die Ligen des Vereins neu suchen (sonst höchstens alle 7 Tage)
+          TEAMS_NEU_SUCHEN: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python3 scripts/teams_update.py
 
       - name: Spielberichte (PDF) aus berichte/ auswerten

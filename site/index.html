@@ -170,7 +170,7 @@ tr.me{background:color-mix(in srgb,var(--brand) 18%,transparent);font-weight:700
 <h2>Weitere Mannschaften</h2>
 <div class="tabs" id="vtabs"></div>
 <div id="vbody"><div class="empty">Wird geladen …</div></div>
-<p class="note" style="margin-top:16px">Nur Tabelle und Spielplan laut handball4all (Spielbetrieb BWHV) – keine Spielberichte und keine Spielerdaten. Aktualisierung zusammen mit den Herren samstags und sonntags ca. 23:00 Uhr.</p>
+<p class="note" style="margin-top:16px">Tabelle und Spielplan laut handball4all (Spielbetrieb BWHV). Die Spielberichte sind als Link zum offiziellen PDF bei handball4all hinterlegt; auf dieser Seite werden sie nicht ausgewertet. Aktualisierung zusammen mit den Herren samstags und sonntags ca. 23:00 Uhr.</p>
 </div></section>
 </main>
 
@@ -181,7 +181,7 @@ tr.me{background:color-mix(in srgb,var(--brand) 18%,transparent);font-weight:700
 <p><b>Schriftarten:</b> Die Schriften werden von Google Fonts geladen; dabei wird die IP-Adresse an Google übermittelt.</p>
 <p><b>Liveticker:</b> Während eines Spiels fragt die Seite den Spielstand direkt bei handball4all (Spielbetrieb BWHV) ab; „Ticker hier anzeigen“ lädt den Ticker von dort. Dabei wird die IP-Adresse an handball4all übermittelt.</p>
 <p id="dsg-gc" hidden><b>Besucherzählung:</b> Zur Zählung der Aufrufe nutzt die Seite GoatCounter (goatcounter.com). Es werden keine Cookies gesetzt und nichts im Browser gespeichert; erfasst werden aufgerufener Reiter, verweisende Seite, Browser, Betriebssystem, Bildschirmgröße und Land. Es entstehen keine Nutzerprofile. Details: <a href="https://www.goatcounter.com/privacy">Datenschutz von GoatCounter</a>.</p>
-<p>Die Seite selbst setzt keine Cookies. Spielerdaten stammen aus den offiziellen Spielberichten; Geburtsdaten werden nicht angezeigt. Für die weiteren Mannschaften (Reiter „Verein“) werden nur Tabellen und Spielpläne gezeigt, keine Spielberichte und keine Namen von Spielerinnen und Spielern.</p>
+<p>Die Seite selbst setzt keine Cookies. Spielerdaten stammen aus den offiziellen Spielberichten; Geburtsdaten werden nicht angezeigt. Für die weiteren Mannschaften (Reiter „Verein“) zeigt die Seite nur Tabellen und Spielpläne; die Spielberichte werden nicht ausgewertet, sondern nur als Link zum öffentlichen PDF bei handball4all angeboten.</p>
 </details></div></footer>
 
 <script>{
@@ -376,7 +376,7 @@ h+=`<div class="next">${next?`<span>Nächstes Spiel</span><span class="num">${es
 if(done.length)h+=`<div class="form" aria-label="Ergebnisse, neuestes rechts">${done.map(g=>`<i class="${g.res}" title="${esc(g.datum+' '+g.heim+' – '+g.gast+' '+g.th+':'+g.tg)}">${g.res}</i>`).join('')}</div>`;
 if(t.tabelle.length)h+=`<h3>Tabelle</h3><div class="card scroll"><table><thead><tr><th class="r">Pl.</th><th>Mannschaft</th><th class="r">Sp</th><th class="r">S</th><th class="r">U</th><th class="r">N</th><th class="r">Tore</th><th class="r hide-s">Diff</th><th class="r">Pkt</th></tr></thead><tbody>${t.tabelle.map(r=>`<tr class="${r.team===t.team?'me':''}"><td class="r">${r.pl}</td><td>${esc(r.team)}</td><td class="r">${r.sp}</td><td class="r">${r.s}</td><td class="r">${r.u}</td><td class="r">${r.n}</td><td class="r">${r.tf}:${r.ta}</td><td class="r hide-s">${r.tf-r.ta>0?'+':''}${r.tf-r.ta}</td><td class="r"><b>${r.pp}:${r.pm}</b></td></tr>`).join('')}</tbody></table></div>`;
 h+=`<h3>Spielplan &amp; Ergebnisse</h3><div class="games">${gs.map(g=>`<div class="g ${g.res==='S'?'w':g.res==='N'?'l':''}"><div class="d"><b>${esc(g.datum.slice(0,6))}</b>${esc(g.tag)} ${esc(g.zeit)}</div>
-<div><div class="t">${esc(g.heim)} – ${esc(g.gast)}</div><div class="v">${g.home?'Heim':'Auswärts'}${g.halle?` · ${esc(g.halle)}, ${esc(g.ort)} · <a href="${maps(g)}">Route</a>`:''}${g.kommentar?` · ${esc(g.kommentar)}`:''}</div></div>
+<div><div class="t">${esc(g.heim)} – ${esc(g.gast)}</div><div class="v">${g.home?'Heim':'Auswärts'}${g.halle?` · ${esc(g.halle)}, ${esc(g.ort)} · <a href="${maps(g)}">Route</a>`:''}${g.played&&g.bericht?` · <a href="${esc(g.bericht)}">Spielbericht (PDF)</a>`:''}${g.kommentar?` · ${esc(g.kommentar)}`:''}</div></div>
 <div class="s">${g.played?`${g.th}:${g.tg}${g.hzh!==null&&g.hzh!==undefined?`<small>HZ ${g.hzh}:${g.hzg}</small>`:''}`:'<small>offen</small>'}</div></div>`).join('')}</div>`;
 h+=`<p class="note">Stand laut Quelle: ${esc(String(t.stand_quelle||'–').replace(/^Letzte Änderung:\s*/,''))} · <a href="https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=${encodeURIComponent(t.og)}&lId=${encodeURIComponent(t.cl)}&allGames=1">Liga auf bwhv.org</a></p>`;
 $('vbody').innerHTML=h};
