@@ -30,7 +30,7 @@ h2{font-size:clamp(22px,6.5vw,32px);line-height:1.05;margin:0 0 14px;text-wrap:b
 .top{display:flex;align-items:center;gap:16px;padding:14px max(5vw,16px) 6px}.logo{width:64px;height:64px;flex:none;color:#fafafa}
 .nav{background:#293e2b;border-top:1px solid #3c5640;border-bottom:1px solid #1d2d1f;position:sticky;top:0;z-index:5}.navin{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);scrollbar-width:none}
 .nav a{flex:none;color:#c9d6ca;text-decoration:none;font:600 17px/1 "Barlow Condensed";letter-spacing:.02em;padding:14px 12px;border-bottom:3px solid transparent;min-height:44px}
-.dsg{margin-top:14px}.dsg summary{cursor:pointer;text-decoration:underline;min-height:44px;display:flex;align-items:center}.dsg p{max-width:70ch;margin:6px 0}
+footer.band{padding-top:8px;padding-bottom:20px}.dsg summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;list-style:none}.dsg summary::-webkit-details-marker{display:none}.dsg summary u{text-underline-offset:2px}.dsg p{max-width:70ch;margin:6px 0}
 .nav a[aria-current=page]{color:#fff;border-bottom-color:#fafafa}.nav a:focus-visible{outline:2px solid #fff}
 .view{display:none}.view.on{display:block}.hero{background:#293e2b;color:#fafafa}
 h3{font:800 24px "Barlow Condensed";margin:22px 0 8px}
@@ -170,18 +170,15 @@ tr.me{background:color-mix(in srgb,var(--brand) 18%,transparent);font-weight:700
 <h2>Weitere Mannschaften</h2>
 <div class="tabs" id="vtabs"></div>
 <div id="vbody"><div class="empty">Wird geladen …</div></div>
-<p class="note" style="margin-top:16px">Tabelle und Spielplan laut handball4all (Spielbetrieb BWHV). Die Spielberichte sind als Link zum offiziellen PDF bei handball4all hinterlegt; auf dieser Seite werden sie nicht ausgewertet. Aktualisierung zusammen mit den Herren samstags und sonntags ca. 23:00 Uhr.</p>
 </div></section>
 </main>
 
-<footer class="band note"><div class="wrap"><div id="foot"></div>
-<details class="dsg" id="datenschutz"><summary>Datenschutz</summary>
-<p>Verantwortlich für diese Seite: Felix Rutschke, TSV Lindau Herren (Handball).</p>
-<p><b>Hosting:</b> Die Seite liegt bei GitHub Pages (GitHub Inc.). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, u. a. zur Sicherheit des Dienstes. Details: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
-<p><b>Schriftarten:</b> Die Schriften werden von Google Fonts geladen; dabei wird die IP-Adresse an Google übermittelt.</p>
-<p><b>Liveticker:</b> Während eines Spiels fragt die Seite den Spielstand direkt bei handball4all (Spielbetrieb BWHV) ab; „Ticker hier anzeigen“ lädt den Ticker von dort. Dabei wird die IP-Adresse an handball4all übermittelt.</p>
-<p id="dsg-gc" hidden><b>Besucherzählung:</b> Zur Zählung der Aufrufe nutzt die Seite GoatCounter (goatcounter.com). Es werden keine Cookies gesetzt und nichts im Browser gespeichert; erfasst werden aufgerufener Reiter, verweisende Seite, Browser, Betriebssystem, Bildschirmgröße und Land. Es entstehen keine Nutzerprofile. Details: <a href="https://www.goatcounter.com/privacy">Datenschutz von GoatCounter</a>.</p>
-<p>Die Seite selbst setzt keine Cookies. Spielerdaten stammen aus den offiziellen Spielberichten; Geburtsdaten werden nicht angezeigt. Für die weiteren Mannschaften (Reiter „Verein“) zeigt die Seite nur Tabellen und Spielpläne; die Spielberichte werden nicht ausgewertet, sondern nur als Link zum öffentlichen PDF bei handball4all angeboten.</p>
+<footer class="band note"><div class="wrap">
+<details class="dsg" id="datenschutz"><summary><span id="foot"></span><u>Quellen &amp; Datenschutz</u></summary>
+<p id="quellen"></p>
+<p>Verantwortlich: Felix Rutschke, TSV Lindau Herren (Handball). Die Seite setzt keine Cookies. Spielerdaten stammen aus den offiziellen Spielberichten, ohne Geburtsdaten; bei den weiteren Mannschaften werden die Spielberichte nur verlinkt, nicht ausgewertet.</p>
+<p>Beim Aufruf wird die IP-Adresse technisch bedingt übermittelt an GitHub Pages (Hosting, <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz</a>), Google Fonts (Schriften) und während eines Spiels an handball4all (Liveticker).</p>
+<p id="dsg-gc" hidden>Besucherzählung mit GoatCounter: ohne Cookies und ohne Nutzerprofile; erfasst werden Reiter, verweisende Seite, Browser, Betriebssystem, Bildschirmgröße und Land (<a href="https://www.goatcounter.com/privacy">Datenschutz</a>).</p>
 </details></div></footer>
 
 <script>{
@@ -350,9 +347,10 @@ const hz=SG.filter(g=>g.heim);const zz=hz.map(g=>+g.zuschauer).filter(n=>n>0);
 $('tstats').innerHTML=card('7-Meter',row('TSV Lindau',tt('s7')+'/'+tt('v7')+pc(tt('s7'),tt('v7')))+row('Gegner',tt('os7')+'/'+tt('ov7')+pc(tt('os7'),tt('ov7'))))
 +card('Strafen',row('2 Min. TSV Lindau / Gegner',tt('z')+' / '+tt('oz'))+row('Verwarnungen Spieler TSV Lindau',tt('ver')))
 +card('Zuschauer Heimspiele',hz.map(g=>row(g.datum.slice(0,5)+' vs. '+g.gegner,g.zuschauer)).join('')+(zz.length?row('Ø (mit Angabe)',Math.round(zz.reduce((a,b)=>a+b,0)/zz.length)):''));
-const ab=L.abgerufen?new Date(L.abgerufen).toLocaleString('de-DE',{dateStyle:'medium',timeStyle:'short'}):'–';
 try{liga(L)}catch(e){$('lwarn').innerHTML=`<div class="empty">Liga-Daten konnten nicht ausgewertet werden (${esc(e.message)}).</div>`}
-$('foot').innerHTML=`Quelle: handball4all (Spielbetrieb BWHV), ${esc(L.liga)} ${esc(L.staffel)}. Tabelle/Spielplan: Stand laut Quelle ${esc(String(L.stand_quelle).replace(/^Letzte Änderung:\s*/,''))}, zuletzt geändert ${esc(ab)}. Spielerstatistik: ${SG.length} Spielberichte (letzter vom ${esc(SG.length?SG[SG.length-1].datum:'–')}). Aktualisierung automatisch samstags und sonntags ca. 23:00 Uhr. · <a href="https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=216&lId=166226&allGames=1">Liga auf bwhv.org</a>`;
+{const sq=String(L.stand_quelle||'');const sd=(sq.match(/\d{2}\.\d{2}\.\d{4}/)||[''])[0];
+$('foot').textContent=sd?`Stand ${sd} ·`:'';
+$('quellen').innerHTML=`Daten: handball4all (Spielbetrieb BWHV), ${esc(L.staffel||L.liga)} · <a href="https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=216&lId=166226&allGames=1">Liga auf bwhv.org</a>. Stand laut Quelle: ${esc(sq.replace(/^Letzte Änderung:\s*/,'')||'–')}. Spielerstatistik aus ${SG.length} Spielberichten${SG.length?` (letzter vom ${esc(SG[SG.length-1].datum)})`:''}. Automatisches Update samstags und sonntags ca. 23 Uhr, auch für die weiteren Mannschaften.`}
 draw();
 try{liveInit(L)}catch(e){}
 };
@@ -369,7 +367,7 @@ for(const b of $('vtabs').children)b.setAttribute('aria-pressed',b.dataset.t===t
 const me=t.tabelle.find(r=>r.team===t.team)||{};
 const gs=t.spiele.map(g=>{const played=g.th!==null&&g.th!==undefined,f=played?(g.home?g.th:g.tg):null,a=played?(g.home?g.tg:g.th):null;return{...g,played,f,a,opp:g.home?g.gast:g.heim,res:played?(f>a?'S':f<a?'N':'U'):null}});
 const done=gs.filter(g=>g.played),open=gs.filter(g=>!g.played),next=open.find(g=>g.iso>=today);
-let h=`<h3 style="margin-top:4px">${esc(t.name)}</h3><p class="note" style="margin:0 0 12px">${esc(t.team)} · ${esc(t.staffel||t.liga)}</p>`;
+let h=`<h3 style="margin-top:4px">${esc(t.name)}</h3><p class="note" style="margin:0 0 12px">${esc(t.team)} · ${esc(t.staffel||t.liga)} · <a href="https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=${encodeURIComponent(t.og)}&lId=${encodeURIComponent(t.cl)}&allGames=1">bwhv.org</a></p>`;
 if(t.fehler)h+=`<p class="note">Hinweis: ${esc(t.fehler)}</p>`;
 if(t.tabelle.length)h+=`<div class="kpis">${[[(me.pl??'–')+'.','Tabellenplatz'],[(me.pp??'–')+':'+(me.pm??'–'),'Punkte'],[(me.tf??'–')+':'+(me.ta??'–'),'Tore'],[String(done.length)+' / '+gs.length,'Spiele gespielt']].map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div>`;
 h+=`<div class="next">${next?`<span>Nächstes Spiel</span><span class="num">${esc(next.tag)}, ${esc(next.datum)} · ${esc(next.zeit)} Uhr</span><span>${next.home?'Heim gegen':'Auswärts bei'} <b>${esc(next.opp)}</b>${next.halle?` · <a style="color:#fff" href="${maps(next)}">${esc(next.halle)}, ${esc(next.ort)}</a>`:''}</span>`:'<span>Keine offenen Spiele</span>'}</div>`;
@@ -378,7 +376,6 @@ if(t.tabelle.length)h+=`<h3>Tabelle</h3><div class="card scroll"><table><thead><
 h+=`<h3>Spielplan &amp; Ergebnisse</h3><div class="games">${gs.map(g=>`<div class="g ${g.res==='S'?'w':g.res==='N'?'l':''}"><div class="d"><b>${esc(g.datum.slice(0,6))}</b>${esc(g.tag)} ${esc(g.zeit)}</div>
 <div><div class="t">${esc(g.heim)} – ${esc(g.gast)}</div><div class="v">${g.home?'Heim':'Auswärts'}${g.halle?` · ${esc(g.halle)}, ${esc(g.ort)} · <a href="${maps(g)}">Route</a>`:''}${g.played&&g.bericht?` · <a href="${esc(g.bericht)}">Spielbericht (PDF)</a>`:''}${g.kommentar?` · ${esc(g.kommentar)}`:''}</div></div>
 <div class="s">${g.played?`${g.th}:${g.tg}${g.hzh!==null&&g.hzh!==undefined?`<small>HZ ${g.hzh}:${g.hzg}</small>`:''}`:'<small>offen</small>'}</div></div>`).join('')}</div>`;
-h+=`<p class="note">Stand laut Quelle: ${esc(String(t.stand_quelle||'–').replace(/^Letzte Änderung:\s*/,''))} · <a href="https://www.bwhv.org/spielbetrieb/ergebnisse/tabellen#/league?ogId=${encodeURIComponent(t.og)}&lId=${encodeURIComponent(t.cl)}&allGames=1">Liga auf bwhv.org</a></p>`;
 $('vbody').innerHTML=h};
 $('vtabs').innerHTML=TS.length>1?TS.map(t=>`<button type="button" data-t="${esc(t.id)}" aria-pressed="false">${esc(t.name)}</button>`).join(''):'';
 $('vtabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.t;render()};
