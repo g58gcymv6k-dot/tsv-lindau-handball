@@ -331,7 +331,8 @@ const SG=S.spiele;const P={};
 SG.forEach((g,i)=>g.spieler.forEach(p=>{const q=P[p.name]||(P[p.name]={name:p.name,nrs:new Set(),sp:0,t:0,s7:0,v7:0,ver:0,z:0,disq:0,pg:Array(SG.length).fill(null)});
 q.nrs.add(p.nr);q.sp++;for(const k of['t','s7','v7','ver','z','disq'])q[k]+=p[k]||0;q.pg[i]=p.t}));
 const PL=Object.values(P).map(p=>({...p,nrs:[...p.nrs].sort((a,b)=>a-b),avg:p.sp?p.t/p.sp:0}));
-const renderP=k=>{const l=[...PL].sort((a,b)=>b[k]-a[k]||b.t-a.t||a.name.localeCompare(b.name));
+const q7=p=>p.v7?p.s7/p.v7:-1;// 7m-Quote, ohne Versuch ganz unten
+const renderP=k=>{const l=[...PL].sort((a,b)=>b[k]-a[k]||(k==='s7'?q7(b)-q7(a)||b.v7-a.v7:0)||b.t-a.t||a.name.localeCompare(b.name));
 document.querySelector('#ptab tbody').innerHTML=l.map(p=>`<tr><td>${esc(p.name)} <span class="note">#${esc(p.nrs.join('/'))}</span></td><td class="r">${p.sp}</td><td class="r"><b>${p.t}</b></td><td class="r">${dez(p.avg)}</td><td class="r">${p.v7?p.s7+'/'+p.v7:'–'}</td><td class="r">${p.ver||'–'}</td><td class="r">${p.z||'–'}</td><td class="r">${p.disq||'–'}</td></tr>`).join('')};
 renderP('t');
 $('ptabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('ptabs').children)x.setAttribute('aria-pressed',x===b);renderP(b.dataset.k)});
