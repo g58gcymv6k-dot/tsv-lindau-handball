@@ -2,7 +2,7 @@
  "liga": "Männer Bezirksoberliga",
  "staffel": "Männer Bezirksoberliga - Hallenrunde 2026/2027",
  "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 18:54h",
- "abgerufen": "2026-12-19T19:15+00:00",
+ "abgerufen": "2026-12-19T19:19+00:00",
  "tabelle": [
   {
    "pl": 1,
@@ -355,8 +355,8 @@
    "zeit": "20:00",
    "heim": "TSV Lindau",
    "gast": "Bregenz Handb. 2",
-   "th": 8,
-   "tg": 6,
+   "th": null,
+   "tg": null,
    "hzh": null,
    "hzg": null,
    "halle": "Sporthalle",
@@ -1507,8 +1507,8 @@
    "zeit": "20:00",
    "heim": "HSG Friedrichshafen-Fischbach",
    "gast": "TS Dornbirn",
-   "th": 5,
-   "tg": 8,
+   "th": null,
+   "tg": null,
    "hzh": null,
    "hzg": null,
    "ort": "Friedrichshafen",
@@ -1521,8 +1521,8 @@
    "zeit": "20:00",
    "heim": "TSV Lindau",
    "gast": "Bregenz Handball 2",
-   "th": 8,
-   "tg": 6,
+   "th": null,
+   "tg": null,
    "hzh": null,
    "hzg": null,
    "ort": "Lindau-Aeschach",
@@ -2397,10 +2397,5 @@
    "kommentar": ""
   }
  ],
- "pruefung": [
-  "Bregenz Handball 2: Spiele/Tore aus Spielplan 12 / 370:302, Tabelle 11 / 364:294",
-  "HSG Friedrichshafen-Fischbach: Spiele/Tore aus Spielplan 12 / 348:336, Tabelle 11 / 343:328",
-  "TSV Lindau: Spiele/Tore aus Spielplan 12 / 325:314, Tabelle 11 / 317:308",
-  "TS Dornbirn: Spiele/Tore aus Spielplan 12 / 355:361, Tabelle 11 / 347:356"
- ]
+ "pruefung": []
 }
