@@ -245,9 +245,10 @@ $('rkg').innerHTML=h;
 const lshow=p=>{for(const x of $('ltabs').children)x.setAttribute('aria-pressed',x.dataset.l===p);for(const d of document.querySelectorAll('.lp'))d.classList.toggle('on',d.id==='l-'+p)};
 $('ltabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)lshow(b.dataset.l)});lshow('tag');
 // ---------- Liveticker (direkt von handball4all, nur rund um Spielzeiten) ----------
-// Gleiche Felder/Adresse wie im handball4all-Portal: live, gToken, gAppid -> service/ticker.html?token=&appid=
+// Felder live, gToken, gAppid. service/ticker.html verliert beim Weiterleiten den Token (getestet 19.12.2026),
+// daher direkt service/ticker/index.html?token= (appid nur, wenn übermittelt; war am 19.12.2026 leer)
 const LIVE_URL='https://spo.handball4all.de/service/if_g_json.php?ca=1&cl=166226&cmd=ps&og=216';
-const TICKER=(g,proto)=>`${proto}://spo.handball4all.de/service/ticker.html?token=${encodeURIComponent(g.gToken)}&appid=${encodeURIComponent(g.gAppid)}`;
+const TICKER=g=>`https://spo.handball4all.de/service/ticker/index.html?token=${encodeURIComponent(g.gToken)}${g.gAppid?'&appid='+encodeURIComponent(g.gAppid):''}`;
 const TEST=new URLSearchParams(location.search).has('livetest');
 let liveT=null,liveBusy=false,liveFrame=null;
 const liveInit=L=>{
@@ -263,7 +264,7 @@ const render=(games,err)=>{
 const live=games.filter(g=>g.live===true||g.live==='true'||g.live===1);
 const meL=live.filter(g=>String(g.gHomeTeam).trim()===ME||String(g.gGuestTeam).trim()===ME);
 const sc=g=>{const h=goals(g.gHomeGoals),a=goals(g.gGuestGoals);return h!==null&&a!==null?`${h}:${a}`:'–:–'};
-const btns=(g,frame)=>g.gToken?`<a class="btn" href="${esc(TICKER(g,'http'))}" target="_blank" rel="noopener">Liveticker öffnen</a>${frame?`<button class="btn" type="button" id="lvf">${liveFrame===g.gID?'Ticker ausblenden':'Ticker hier anzeigen'}</button>`:''}`:'<span class="note">Kein Ticker-Link übermittelt</span>';
+const btns=(g,frame)=>g.gToken?`<a class="btn" href="${esc(TICKER(g))}" target="_blank" rel="noopener">Liveticker öffnen</a>${frame?`<button class="btn" type="button" id="lvf">${liveFrame===g.gID?'Ticker ausblenden':'Ticker hier anzeigen'}</button>`:''}`:'<span class="note">Kein Ticker-Link übermittelt</span>';
 const tst=TEST?' <span class="note">(TESTANSICHT, keine echten Daten)</span>':'';
 // Übersicht
 let h='';
@@ -276,10 +277,10 @@ $('live').innerHTML=h;
 // eingebetteter Ticker: nur beim Umschalten ändern, damit er nicht jede Minute neu lädt
 const fg=meL.find(g=>g.gID===liveFrame&&g.gToken),fe=$('liveframe');
 if(!fg){fe.innerHTML='';liveFrame=null}
-else if(fe.dataset.id!==String(fg.gID)||!fe.firstChild){fe.dataset.id=fg.gID;fe.innerHTML=`<iframe src="${esc(TICKER(fg,'https'))}" title="Liveticker" loading="lazy"></iframe><p class="note" style="margin:6px 0 0">Bleibt das Feld leer, bitte „Liveticker öffnen“ nutzen.</p>`}
+else if(fe.dataset.id!==String(fg.gID)||!fe.firstChild){fe.dataset.id=fg.gID;fe.innerHTML=`<iframe src="${esc(TICKER(fg))}" title="Liveticker" loading="lazy"></iframe><p class="note" style="margin:6px 0 0">Bleibt das Feld leer, bitte „Liveticker öffnen“ nutzen.</p>`}
 const b=$('lvf');if(b)b.onclick=()=>{const g=meL[0];liveFrame=liveFrame===g.gID?null:g.gID;render(games,err)};
 // Liga
-$('llive').innerHTML=live.length?`<h3 style="margin-top:0">Jetzt live${tst}</h3><div class="ll">${live.map(g=>`<div class="lv"><div><span class="badge">LIVE</span> <b>${esc(g.gHomeTeam)} – ${esc(g.gGuestTeam)}</b><div class="note">seit ${esc(g.gTime)} Uhr${g.gGymnasiumTown?' · '+esc(g.gGymnasiumTown):''}</div></div><div class="sc" style="text-align:right">${sc(g)}</div><div style="grid-column:1/-1">${g.gToken?`<a class="btn" href="${esc(TICKER(g,'http'))}" target="_blank" rel="noopener">Liveticker</a>`:'<span class="note">Kein Ticker-Link übermittelt</span>'}</div></div>`).join('')}</div>`
+$('llive').innerHTML=live.length?`<h3 style="margin-top:0">Jetzt live${tst}</h3><div class="ll">${live.map(g=>`<div class="lv"><div><span class="badge">LIVE</span> <b>${esc(g.gHomeTeam)} – ${esc(g.gGuestTeam)}</b><div class="note">seit ${esc(g.gTime)} Uhr${g.gGymnasiumTown?' · '+esc(g.gGymnasiumTown):''}</div></div><div class="sc" style="text-align:right">${sc(g)}</div><div style="grid-column:1/-1">${g.gToken?`<a class="btn" href="${esc(TICKER(g))}" target="_blank" rel="noopener">Liveticker</a>`:'<span class="note">Kein Ticker-Link übermittelt</span>'}</div></div>`).join('')}</div>`
 :(anyIn()?`<div class="lw" style="margin-bottom:14px">${err?'Live-Daten derzeit nicht abrufbar.':'Gerade läuft kein Spiel mit Liveticker.'}</div>`:'');
 };
 const testDaten=()=>[{gID:'t1',live:true,gToken:'test',gAppid:'test',gTime:'18:00',gHomeTeam:ME,gGuestTeam:'TSB Ravensburg',gHomeGoals:'14',gGuestGoals:'12',gGymnasiumTown:'Lindau'},
