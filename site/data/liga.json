@@ -1,8 +1,8 @@
 {
  "liga": "Männer Bezirksoberliga",
  "staffel": "Männer Bezirksoberliga - Hallenrunde 2026/2027",
- "stand_quelle": "Letzte Änderung: So, 13.12.2026, 18:25h",
- "abgerufen": "2026-12-13T17:41+00:00",
+ "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 18:54h",
+ "abgerufen": "2026-12-19T19:15+00:00",
  "tabelle": [
   {
    "pl": 1,
@@ -114,18 +114,30 @@
   },
   {
    "pl": 10,
-   "team": "TSB 1847 Ravensburg",
-   "sp": 11,
+   "team": "Aalener Sportallianz",
+   "sp": 12,
    "s": 3,
    "u": 0,
-   "n": 8,
-   "tf": 302,
-   "ta": 345,
+   "n": 9,
+   "tf": 354,
+   "ta": 396,
    "pp": 6,
-   "pm": 16
+   "pm": 18
   },
   {
    "pl": 11,
+   "team": "TSB 1847 Ravensburg",
+   "sp": 12,
+   "s": 3,
+   "u": 0,
+   "n": 9,
+   "tf": 329,
+   "ta": 376,
+   "pp": 6,
+   "pm": 18
+  },
+  {
+   "pl": 12,
    "team": "SC Lehr",
    "sp": 11,
    "s": 2,
@@ -133,18 +145,6 @@
    "n": 9,
    "tf": 306,
    "ta": 358,
-   "pp": 4,
-   "pm": 18
-  },
-  {
-   "pl": 12,
-   "team": "Aalener Sportallianz",
-   "sp": 11,
-   "s": 2,
-   "u": 0,
-   "n": 9,
-   "tf": 323,
-   "ta": 369,
    "pp": 4,
    "pm": 18
   }
@@ -355,8 +355,8 @@
    "zeit": "20:00",
    "heim": "TSV Lindau",
    "gast": "Bregenz Handb. 2",
-   "th": null,
-   "tg": null,
+   "th": 8,
+   "tg": 6,
    "hzh": null,
    "hzg": null,
    "halle": "Sporthalle",
@@ -1479,10 +1479,10 @@
    "zeit": "17:30",
    "heim": "TSB 1847 Ravensburg",
    "gast": "Aalener Sportallianz",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 27,
+   "tg": 31,
+   "hzh": 10,
+   "hzg": 12,
    "ort": "Ravensburg",
    "kommentar": ""
   },
@@ -1507,8 +1507,8 @@
    "zeit": "20:00",
    "heim": "HSG Friedrichshafen-Fischbach",
    "gast": "TS Dornbirn",
-   "th": null,
-   "tg": null,
+   "th": 5,
+   "tg": 8,
    "hzh": null,
    "hzg": null,
    "ort": "Friedrichshafen",
@@ -1521,8 +1521,8 @@
    "zeit": "20:00",
    "heim": "TSV Lindau",
    "gast": "Bregenz Handball 2",
-   "th": null,
-   "tg": null,
+   "th": 8,
+   "tg": 6,
    "hzh": null,
    "hzg": null,
    "ort": "Lindau-Aeschach",
@@ -2397,5 +2397,10 @@
    "kommentar": ""
   }
  ],
- "pruefung": []
+ "pruefung": [
+  "Bregenz Handball 2: Spiele/Tore aus Spielplan 12 / 370:302, Tabelle 11 / 364:294",
+  "HSG Friedrichshafen-Fischbach: Spiele/Tore aus Spielplan 12 / 348:336, Tabelle 11 / 343:328",
+  "TSV Lindau: Spiele/Tore aus Spielplan 12 / 325:314, Tabelle 11 / 317:308",
+  "TS Dornbirn: Spiele/Tore aus Spielplan 12 / 355:361, Tabelle 11 / 347:356"
+ ]
 }

@@ -325,7 +325,7 @@
      "home": true
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l166426",
@@ -602,7 +602,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l167611",
@@ -612,22 +612,34 @@
    "cl": 167611,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: So, 13.12.2026, 12:45h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 19:29h",
    "tabelle": [
     {
      "pl": 1,
      "team": "SG Herbrechtingen-Bolheim",
-     "sp": 9,
-     "s": 8,
+     "sp": 10,
+     "s": 9,
      "u": 0,
      "n": 1,
-     "tf": 293,
-     "ta": 208,
-     "pp": 16,
+     "tf": 327,
+     "ta": 232,
+     "pp": 18,
      "pm": 2
     },
     {
      "pl": 2,
+     "team": "TSV Lindau",
+     "sp": 10,
+     "s": 7,
+     "u": 1,
+     "n": 2,
+     "tf": 307,
+     "ta": 252,
+     "pp": 15,
+     "pm": 5
+    },
+    {
+     "pl": 3,
      "team": "BW Feldkirch",
      "sp": 9,
      "s": 6,
@@ -635,18 +647,6 @@
      "n": 2,
      "tf": 236,
      "ta": 190,
-     "pp": 13,
-     "pm": 5
-    },
-    {
-     "pl": 3,
-     "team": "TSV Lindau",
-     "sp": 9,
-     "s": 6,
-     "u": 1,
-     "n": 2,
-     "tf": 277,
-     "ta": 229,
      "pp": 13,
      "pm": 5
     },
@@ -677,14 +677,14 @@
     {
      "pl": 6,
      "team": "SG Hofen/Hüttlingen",
-     "sp": 8,
+     "sp": 9,
      "s": 3,
      "u": 0,
-     "n": 5,
-     "tf": 152,
-     "ta": 189,
+     "n": 6,
+     "tf": 175,
+     "ta": 219,
      "pp": 6,
-     "pm": 10
+     "pm": 12
     },
     {
      "pl": 7,
@@ -701,14 +701,14 @@
     {
      "pl": 8,
      "team": "SV Tannau",
-     "sp": 9,
+     "sp": 10,
      "s": 1,
      "u": 3,
-     "n": 5,
-     "tf": 239,
-     "ta": 262,
+     "n": 6,
+     "tf": 263,
+     "ta": 296,
      "pp": 5,
-     "pm": 13
+     "pm": 15
     },
     {
      "pl": 9,
@@ -902,16 +902,16 @@
      "zeit": "18:15",
      "heim": "TSV Lindau",
      "gast": "SG Hofen/Hüttlingen",
-     "th": null,
-     "tg": null,
-     "hzh": null,
-     "hzg": null,
+     "th": 30,
+     "tg": 23,
+     "hzh": 15,
+     "hzg": 9,
      "halle": "Sporthalle",
      "ort": "Lindau-Aeschach",
      "strasse": "Reutiner Straße 1",
      "plz": "88131",
      "kommentar": "",
-     "bericht": "",
+     "bericht": "https://spo.handball4all.de/misc/sboPublicReports.php?sGID=3586249",
      "home": true
     },
     {
@@ -1029,7 +1029,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l166456",
@@ -1039,10 +1039,22 @@
    "cl": 166456,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: Sa, 12.12.2026, 16:31h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 17:06h",
    "tabelle": [
     {
      "pl": 1,
+     "team": "TSG Ailingen",
+     "sp": 8,
+     "s": 5,
+     "u": 2,
+     "n": 1,
+     "tf": 209,
+     "ta": 181,
+     "pp": 12,
+     "pm": 4
+    },
+    {
+     "pl": 2,
      "team": "HC Hohenems",
      "sp": 8,
      "s": 5,
@@ -1054,52 +1066,40 @@
      "pm": 5
     },
     {
-     "pl": 2,
-     "team": "TSG Ailingen",
-     "sp": 7,
-     "s": 4,
-     "u": 2,
-     "n": 1,
-     "tf": 185,
-     "ta": 158,
-     "pp": 10,
-     "pm": 4
-    },
-    {
      "pl": 3,
      "team": "TSV Lindau",
-     "sp": 7,
+     "sp": 8,
      "s": 4,
      "u": 1,
-     "n": 2,
-     "tf": 150,
-     "ta": 124,
+     "n": 3,
+     "tf": 173,
+     "ta": 148,
      "pp": 9,
-     "pm": 5
+     "pm": 7
     },
     {
      "pl": 4,
      "team": "HC Lustenau",
-     "sp": 7,
-     "s": 3,
+     "sp": 8,
+     "s": 4,
      "u": 0,
      "n": 4,
-     "tf": 177,
-     "ta": 170,
-     "pp": 6,
+     "tf": 215,
+     "ta": 202,
+     "pp": 8,
      "pm": 8
     },
     {
      "pl": 5,
      "team": "JSG Bodensee 2",
-     "sp": 7,
+     "sp": 8,
      "s": 0,
      "u": 0,
-     "n": 7,
-     "tf": 123,
-     "ta": 205,
+     "n": 8,
+     "tf": 155,
+     "ta": 243,
      "pp": 0,
-     "pm": 14
+     "pm": 16
     }
    ],
    "spiele": [
@@ -1224,15 +1224,15 @@
      "zeit": "16:30",
      "heim": "TSG Ailingen",
      "gast": "TSV Lindau",
-     "th": null,
-     "tg": null,
-     "hzh": null,
-     "hzg": null,
+     "th": 24,
+     "tg": 23,
+     "hzh": 0,
+     "hzg": 0,
      "halle": "Sporthalle",
      "ort": "Friedrichshafen-Ailingen",
      "strasse": "Fohlenstraße 19",
      "plz": "88048",
-     "kommentar": "alt: 14:45",
+     "kommentar": "alt: 14:45 / SBO defekt!",
      "bericht": "",
      "home": false
     },
@@ -1256,7 +1256,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l167641",
@@ -1266,7 +1266,7 @@
    "cl": 167641,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: So, 13.12.2026, 15:43h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 17:05h",
    "tabelle": [
     {
      "pl": 1,
@@ -1283,37 +1283,37 @@
     {
      "pl": 2,
      "team": "TSV Lindau",
-     "sp": 10,
-     "s": 8,
+     "sp": 11,
+     "s": 9,
      "u": 0,
      "n": 2,
-     "tf": 262,
-     "ta": 228,
-     "pp": 16,
+     "tf": 288,
+     "ta": 246,
+     "pp": 18,
      "pm": 4
     },
     {
      "pl": 3,
      "team": "SSV Dornbirn/Schoren 2",
-     "sp": 10,
-     "s": 6,
+     "sp": 11,
+     "s": 7,
      "u": 0,
      "n": 4,
-     "tf": 304,
-     "ta": 238,
-     "pp": 12,
+     "tf": 338,
+     "ta": 259,
+     "pp": 14,
      "pm": 8
     },
     {
      "pl": 4,
      "team": "BW Feldkirch",
-     "sp": 8,
-     "s": 4,
+     "sp": 9,
+     "s": 5,
      "u": 0,
      "n": 4,
-     "tf": 212,
-     "ta": 192,
-     "pp": 8,
+     "tf": 239,
+     "ta": 213,
+     "pp": 10,
      "pm": 8
     },
     {
@@ -1343,38 +1343,38 @@
     {
      "pl": 7,
      "team": "HSG Friedrichshafen-Fischbach",
-     "sp": 9,
+     "sp": 10,
      "s": 3,
      "u": 0,
-     "n": 6,
-     "tf": 204,
-     "ta": 215,
+     "n": 7,
+     "tf": 225,
+     "ta": 242,
      "pp": 6,
-     "pm": 12
+     "pm": 14
     },
     {
      "pl": 8,
      "team": "HC Hohenems",
-     "sp": 10,
+     "sp": 11,
      "s": 2,
      "u": 1,
-     "n": 7,
-     "tf": 212,
-     "ta": 285,
+     "n": 8,
+     "tf": 230,
+     "ta": 311,
      "pp": 5,
-     "pm": 15
+     "pm": 17
     },
     {
      "pl": 9,
      "team": "MTG Wangen 2",
-     "sp": 10,
+     "sp": 11,
      "s": 1,
      "u": 2,
-     "n": 7,
-     "tf": 148,
-     "ta": 282,
+     "n": 8,
+     "tf": 169,
+     "ta": 316,
      "pp": 4,
-     "pm": 16
+     "pm": 18
     }
    ],
    "spiele": [
@@ -1575,16 +1575,16 @@
      "zeit": "15:30",
      "heim": "HC Hohenems",
      "gast": "TSV Lindau",
-     "th": null,
-     "tg": null,
-     "hzh": null,
-     "hzg": null,
+     "th": 18,
+     "tg": 26,
+     "hzh": 7,
+     "hzg": 13,
      "halle": "Sporthalle Herrenried",
      "ort": "Hohenems",
      "strasse": "Schubertstraße 12",
      "plz": "6845",
      "kommentar": "",
-     "bericht": "",
+     "bericht": "https://spo.handball4all.de/misc/sboPublicReports.php?sGID=3585289",
      "home": false
     },
     {
@@ -1683,7 +1683,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l167676",
@@ -1693,7 +1693,7 @@
    "cl": 167676,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: So, 13.12.2026, 12:30h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 17:40h",
    "tabelle": [
     {
      "pl": 1,
@@ -1710,98 +1710,98 @@
     {
      "pl": 2,
      "team": "TV 1846 Isny",
-     "sp": 9,
-     "s": 8,
+     "sp": 10,
+     "s": 9,
      "u": 0,
      "n": 1,
-     "tf": 235,
-     "ta": 122,
-     "pp": 16,
+     "tf": 247,
+     "ta": 133,
+     "pp": 18,
      "pm": 2
     },
     {
      "pl": 3,
      "team": "HC Hohenems",
-     "sp": 10,
+     "sp": 11,
      "s": 8,
      "u": 0,
-     "n": 2,
-     "tf": 292,
-     "ta": 145,
+     "n": 3,
+     "tf": 303,
+     "ta": 157,
      "pp": 16,
-     "pm": 4
+     "pm": 6
     },
     {
      "pl": 4,
      "team": "SSV Dornbirn/Schoren 3",
-     "sp": 10,
-     "s": 6,
+     "sp": 11,
+     "s": 7,
      "u": 0,
      "n": 4,
-     "tf": 238,
-     "ta": 210,
-     "pp": 12,
+     "tf": 265,
+     "ta": 216,
+     "pp": 14,
      "pm": 8
     },
     {
      "pl": 5,
      "team": "Alpla HC Hard",
-     "sp": 10,
+     "sp": 11,
      "s": 5,
      "u": 0,
-     "n": 5,
-     "tf": 233,
-     "ta": 198,
+     "n": 6,
+     "tf": 255,
+     "ta": 228,
      "pp": 10,
-     "pm": 10
+     "pm": 12
     },
     {
      "pl": 6,
      "team": "TSZ Lindenberg",
-     "sp": 10,
-     "s": 4,
+     "sp": 11,
+     "s": 5,
      "u": 0,
      "n": 6,
-     "tf": 177,
-     "ta": 212,
-     "pp": 8,
+     "tf": 207,
+     "ta": 234,
+     "pp": 10,
      "pm": 12
     },
     {
      "pl": 7,
      "team": "TSV Lindau",
-     "sp": 10,
-     "s": 2,
+     "sp": 11,
+     "s": 3,
      "u": 0,
      "n": 8,
-     "tf": 146,
-     "ta": 248,
-     "pp": 4,
+     "tf": 172,
+     "ta": 258,
+     "pp": 6,
      "pm": 16
     },
     {
      "pl": 8,
      "team": "HC Lustenau 2",
-     "sp": 11,
+     "sp": 12,
      "s": 2,
      "u": 0,
-     "n": 9,
-     "tf": 100,
-     "ta": 250,
+     "n": 10,
+     "tf": 106,
+     "ta": 277,
      "pp": 4,
-     "pm": 18
+     "pm": 20
     },
     {
      "pl": 9,
      "team": "TSG 1847 Leutkirch",
-     "sp": 10,
+     "sp": 11,
      "s": 0,
      "u": 0,
-     "n": 10,
-     "tf": 62,
-     "ta": 275,
+     "n": 11,
+     "tf": 72,
+     "ta": 301,
      "pp": 0,
-     "pm": 20
+     "pm": 22
     }
    ],
    "spiele": [
@@ -2002,16 +2002,16 @@
      "zeit": "16:45",
      "heim": "TSV Lindau",
      "gast": "TSG 1847 Leutkirch",
-     "th": null,
-     "tg": null,
-     "hzh": null,
-     "hzg": null,
+     "th": 26,
+     "tg": 10,
+     "hzh": 14,
+     "hzg": 6,
      "halle": "Sporthalle",
      "ort": "Lindau-Aeschach",
      "strasse": "Reutiner Straße 1",
      "plz": "88131",
      "kommentar": "",
-     "bericht": "",
+     "bericht": "https://spo.handball4all.de/misc/sboPublicReports.php?sGID=3585753",
      "home": true
     },
     {
@@ -2110,7 +2110,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l166541",
@@ -2120,22 +2120,34 @@
    "cl": 166541,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: Sa, 12.12.2026, 14:56h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 16:10h",
    "tabelle": [
     {
      "pl": 1,
      "team": "TSZ Lindenberg 2",
-     "sp": 8,
+     "sp": 9,
      "s": 8,
      "u": 0,
-     "n": 0,
-     "tf": 238,
-     "ta": 105,
+     "n": 1,
+     "tf": 261,
+     "ta": 131,
      "pp": 16,
-     "pm": 0
+     "pm": 2
     },
     {
      "pl": 2,
+     "team": "TSV Lindau",
+     "sp": 8,
+     "s": 6,
+     "u": 0,
+     "n": 2,
+     "tf": 195,
+     "ta": 114,
+     "pp": 12,
+     "pm": 4
+    },
+    {
+     "pl": 3,
      "team": "TS Dornbirn 2",
      "sp": 6,
      "s": 5,
@@ -2147,27 +2159,15 @@
      "pm": 2
     },
     {
-     "pl": 3,
-     "team": "TSV Lindau",
-     "sp": 7,
-     "s": 5,
-     "u": 0,
-     "n": 2,
-     "tf": 169,
-     "ta": 91,
-     "pp": 10,
-     "pm": 4
-    },
-    {
      "pl": 4,
      "team": "TSG 1847 Leutkirch",
-     "sp": 7,
-     "s": 3,
+     "sp": 8,
+     "s": 4,
      "u": 0,
      "n": 4,
-     "tf": 138,
-     "ta": 128,
-     "pp": 6,
+     "tf": 157,
+     "ta": 140,
+     "pp": 8,
      "pm": 8
     },
     {
@@ -2185,14 +2185,14 @@
     {
      "pl": 6,
      "team": "Lauterach HC",
-     "sp": 6,
+     "sp": 7,
      "s": 1,
      "u": 0,
-     "n": 5,
-     "tf": 63,
-     "ta": 98,
+     "n": 6,
+     "tf": 75,
+     "ta": 117,
      "pp": 2,
-     "pm": 10
+     "pm": 12
     },
     {
      "pl": 7,
@@ -2348,16 +2348,16 @@
      "zeit": "15:15",
      "heim": "TSV Lindau",
      "gast": "TSZ Lindenberg 2",
-     "th": null,
-     "tg": null,
-     "hzh": null,
-     "hzg": null,
+     "th": 26,
+     "tg": 23,
+     "hzh": 15,
+     "hzg": 12,
      "halle": "Sporthalle",
      "ort": "Lindau-Aeschach",
      "strasse": "Reutiner Straße 1",
      "plz": "88131",
      "kommentar": "",
-     "bericht": "",
+     "bericht": "https://spo.handball4all.de/misc/sboPublicReports.php?sGID=3585133",
      "home": true
     },
     {
@@ -2437,7 +2437,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l168181",
@@ -2447,7 +2447,7 @@
    "cl": 168181,
    "og": 216,
    "team": "TSV Lindau 2",
-   "stand_quelle": "Letzte Änderung: Di, 08.12.2026, 18:22h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 13:57h",
    "tabelle": [],
    "spiele": [
     {
@@ -2717,7 +2717,7 @@
      "home": true
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l168191",
@@ -2997,7 +2997,7 @@
      "home": true
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l168216",
@@ -3125,7 +3125,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   },
   {
    "id": "l168221",
@@ -3253,7 +3253,7 @@
      "home": false
     }
    ],
-   "fehler": "Daten konnten zuletzt nicht aktualisiert werden."
+   "fehler": ""
   }
  ],
  "suche": {
@@ -3358,5 +3358,5 @@
    }
   ]
  },
- "abgerufen": "2026-12-16T21:29+00:00"
+ "abgerufen": "2026-12-19T19:16+00:00"
 }
