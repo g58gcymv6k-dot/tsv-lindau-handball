@@ -95,6 +95,9 @@ def umwandeln(raw, team=TEAM):
         except ValueError:
             iso = ''
         th, tg = zahl(g.get('gHomeGoals')), zahl(g.get('gGuestGoals'))
+        # Laufendes Spiel: Tore sind nur Zwischenstand -> wie ungespielt behandeln (sonst zählt er als Ergebnis)
+        if g.get('live') in (True, 1, 'true', '1'):
+            th = tg = None
         gespielt = th is not None and tg is not None
         # Liga-weite Spiele (nur Ergebnisse/Termine, keine Personen)
         alle.append(dict(datum=datum, iso=iso, tag=str(g.get('gWDay', '')).strip(), zeit=str(g.get('gTime', '')).strip(),
@@ -108,7 +111,7 @@ def umwandeln(raw, team=TEAM):
             continue
         sgid = zahl(g.get('sGID')) or 0
         spiele.append(dict(datum=datum, iso=iso, tag=str(g.get('gWDay', '')).strip(), zeit=str(g.get('gTime', '')).strip(),
-                           heim=h, gast=gu, th=zahl(g.get('gHomeGoals')), tg=zahl(g.get('gGuestGoals')),
+                           heim=h, gast=gu, th=th, tg=tg,
                            hzh=zahl(g.get('gHomeGoals_1')), hzg=zahl(g.get('gGuestGoals_1')),
                            halle=str(g.get('gGymnasiumName', '')).strip(), ort=str(g.get('gGymnasiumTown', '')).strip(),
                            strasse=str(g.get('gGymnasiumStreet', '')).strip(), plz=str(g.get('gGymnasiumPostal', '')).strip(),
