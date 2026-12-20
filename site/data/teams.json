@@ -8,7 +8,7 @@
    "cl": 166276,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: So, 13.12.2026, 19:30h",
+   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 21:45h",
    "tabelle": [
     {
      "pl": 1,
@@ -37,41 +37,29 @@
     {
      "pl": 3,
      "team": "HSG Illertal",
-     "sp": 5,
-     "s": 3,
+     "sp": 6,
+     "s": 4,
      "u": 0,
      "n": 2,
-     "tf": 117,
-     "ta": 116,
-     "pp": 6,
+     "tf": 145,
+     "ta": 143,
+     "pp": 8,
      "pm": 4
     },
     {
      "pl": 4,
      "team": "TSF Ludwigsfeld",
-     "sp": 5,
-     "s": 2,
-     "u": 0,
-     "n": 3,
-     "tf": 147,
-     "ta": 156,
-     "pp": 4,
-     "pm": 6
-    },
-    {
-     "pl": 5,
-     "team": "HC Lustenau 2",
      "sp": 6,
      "s": 2,
      "u": 0,
      "n": 4,
-     "tf": 153,
-     "ta": 180,
+     "tf": 174,
+     "ta": 184,
      "pp": 4,
      "pm": 8
     },
     {
-     "pl": 6,
+     "pl": 5,
      "team": "TSV 1848 Bad Saulgau",
      "sp": 6,
      "s": 2,
@@ -79,6 +67,18 @@
      "n": 4,
      "tf": 110,
      "ta": 125,
+     "pp": 4,
+     "pm": 8
+    },
+    {
+     "pl": 6,
+     "team": "HC Lustenau 2",
+     "sp": 6,
+     "s": 2,
+     "u": 0,
+     "n": 4,
+     "tf": 153,
+     "ta": 180,
      "pp": 4,
      "pm": 8
     },
@@ -3358,5 +3358,5 @@
    }
   ]
  },
- "abgerufen": "2026-12-19T19:16+00:00"
+ "abgerufen": "2026-12-20T00:22+00:00"
 }
