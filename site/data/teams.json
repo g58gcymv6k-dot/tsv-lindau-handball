@@ -612,7 +612,7 @@
    "cl": 167611,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 19:29h",
+   "stand_quelle": "Letzte Änderung: So, 20.12.2026, 19:21h",
    "tabelle": [
     {
      "pl": 1,
@@ -640,38 +640,38 @@
     },
     {
      "pl": 3,
-     "team": "BW Feldkirch",
-     "sp": 9,
-     "s": 6,
-     "u": 1,
-     "n": 2,
-     "tf": 236,
-     "ta": 190,
-     "pp": 13,
-     "pm": 5
+     "team": "TSG Schnaitheim",
+     "sp": 10,
+     "s": 7,
+     "u": 0,
+     "n": 3,
+     "tf": 286,
+     "ta": 243,
+     "pp": 14,
+     "pm": 6
     },
     {
      "pl": 4,
-     "team": "TSG Schnaitheim",
-     "sp": 9,
+     "team": "BW Feldkirch",
+     "sp": 10,
      "s": 6,
-     "u": 0,
+     "u": 1,
      "n": 3,
-     "tf": 247,
-     "ta": 211,
-     "pp": 12,
-     "pm": 6
+     "tf": 257,
+     "ta": 224,
+     "pp": 13,
+     "pm": 7
     },
     {
      "pl": 5,
      "team": "HSG Langenau/Elchingen",
-     "sp": 8,
-     "s": 5,
+     "sp": 9,
+     "s": 6,
      "u": 0,
      "n": 3,
-     "tf": 191,
-     "ta": 180,
-     "pp": 10,
+     "tf": 225,
+     "ta": 201,
+     "pp": 12,
      "pm": 6
     },
     {
@@ -689,14 +689,14 @@
     {
      "pl": 7,
      "team": "SG Ulm & Wiblingen",
-     "sp": 9,
+     "sp": 10,
      "s": 2,
      "u": 1,
-     "n": 6,
-     "tf": 202,
-     "ta": 269,
+     "n": 7,
+     "tf": 234,
+     "ta": 308,
      "pp": 5,
-     "pm": 13
+     "pm": 15
     },
     {
      "pl": 8,
@@ -1266,7 +1266,7 @@
    "cl": 167641,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 17:05h",
+   "stand_quelle": "Letzte Änderung: So, 20.12.2026, 13:56h",
    "tabelle": [
     {
      "pl": 1,
@@ -1318,27 +1318,27 @@
     },
     {
      "pl": 5,
-     "team": "HC LJG Vogt",
-     "sp": 9,
+     "team": "Bregenz Handball",
+     "sp": 11,
      "s": 4,
-     "u": 0,
-     "n": 5,
-     "tf": 187,
-     "ta": 198,
-     "pp": 8,
-     "pm": 10
+     "u": 1,
+     "n": 6,
+     "tf": 222,
+     "ta": 247,
+     "pp": 9,
+     "pm": 13
     },
     {
      "pl": 6,
-     "team": "Bregenz Handball",
+     "team": "HC LJG Vogt",
      "sp": 10,
-     "s": 3,
-     "u": 1,
+     "s": 4,
+     "u": 0,
      "n": 6,
-     "tf": 199,
-     "ta": 226,
-     "pp": 7,
-     "pm": 13
+     "tf": 208,
+     "ta": 221,
+     "pp": 8,
+     "pm": 12
     },
     {
      "pl": 7,
@@ -2120,7 +2120,7 @@
    "cl": 166541,
    "og": 216,
    "team": "TSV Lindau",
-   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 16:10h",
+   "stand_quelle": "Letzte Änderung: So, 20.12.2026, 11:02h",
    "tabelle": [
     {
      "pl": 1,
@@ -2136,6 +2136,18 @@
     },
     {
      "pl": 2,
+     "team": "TS Dornbirn 2",
+     "sp": 7,
+     "s": 6,
+     "u": 0,
+     "n": 1,
+     "tf": 185,
+     "ta": 111,
+     "pp": 12,
+     "pm": 2
+    },
+    {
+     "pl": 3,
      "team": "TSV Lindau",
      "sp": 8,
      "s": 6,
@@ -2145,18 +2157,6 @@
      "ta": 114,
      "pp": 12,
      "pm": 4
-    },
-    {
-     "pl": 3,
-     "team": "TS Dornbirn 2",
-     "sp": 6,
-     "s": 5,
-     "u": 0,
-     "n": 1,
-     "tf": 142,
-     "ta": 98,
-     "pp": 10,
-     "pm": 2
     },
     {
      "pl": 4,
@@ -2197,14 +2197,14 @@
     {
      "pl": 7,
      "team": "HSG Friedrichshafen-Fischbach 3",
-     "sp": 7,
+     "sp": 8,
      "s": 0,
      "u": 1,
-     "n": 6,
-     "tf": 97,
-     "ta": 194,
+     "n": 7,
+     "tf": 110,
+     "ta": 237,
      "pp": 1,
-     "pm": 13
+     "pm": 15
     }
    ],
    "spiele": [
@@ -3358,5 +3358,5 @@
    }
   ]
  },
- "abgerufen": "2026-12-20T00:22+00:00"
+ "abgerufen": "2026-12-21T00:53+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "liga": "Männer Bezirksoberliga",
  "staffel": "Männer Bezirksoberliga - Hallenrunde 2026/2027",
- "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 21:25h",
- "abgerufen": "2026-12-19T20:43+00:00",
+ "stand_quelle": "Letzte Änderung: So, 20.12.2026, 18:28h",
+ "abgerufen": "2026-12-21T00:52+00:00",
  "tabelle": [
   {
    "pl": 1,
@@ -18,6 +18,18 @@
   },
   {
    "pl": 2,
+   "team": "TSG Söflingen 2",
+   "sp": 12,
+   "s": 9,
+   "u": 0,
+   "n": 3,
+   "tf": 408,
+   "ta": 349,
+   "pp": 18,
+   "pm": 6
+  },
+  {
+   "pl": 3,
    "team": "HC Hohenems",
    "sp": 12,
    "s": 8,
@@ -27,18 +39,6 @@
    "ta": 322,
    "pp": 17,
    "pm": 7
-  },
-  {
-   "pl": 3,
-   "team": "TSG Söflingen 2",
-   "sp": 11,
-   "s": 8,
-   "u": 0,
-   "n": 3,
-   "tf": 374,
-   "ta": 326,
-   "pp": 16,
-   "pm": 6
   },
   {
    "pl": 4,
@@ -78,18 +78,6 @@
   },
   {
    "pl": 7,
-   "team": "HSG Langenau/Elchingen 2",
-   "sp": 11,
-   "s": 5,
-   "u": 0,
-   "n": 6,
-   "tf": 293,
-   "ta": 284,
-   "pp": 10,
-   "pm": 12
-  },
-  {
-   "pl": 8,
    "team": "TV Gerhausen 1900 2",
    "sp": 12,
    "s": 4,
@@ -97,6 +85,18 @@
    "n": 6,
    "tf": 338,
    "ta": 368,
+   "pp": 10,
+   "pm": 14
+  },
+  {
+   "pl": 8,
+   "team": "HSG Langenau/Elchingen 2",
+   "sp": 12,
+   "s": 5,
+   "u": 0,
+   "n": 7,
+   "tf": 316,
+   "ta": 318,
    "pp": 10,
    "pm": 14
   },
@@ -1535,10 +1535,10 @@
    "zeit": "17:00",
    "heim": "HSG Langenau/Elchingen 2",
    "gast": "TSG Söflingen 2",
-   "th": null,
-   "tg": null,
-   "hzh": null,
-   "hzg": null,
+   "th": 23,
+   "tg": 34,
+   "hzh": 10,
+   "hzg": 16,
    "ort": "Elchingen-Unterelchingen",
    "kommentar": ""
   },
