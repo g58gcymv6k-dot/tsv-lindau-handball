@@ -2447,7 +2447,7 @@
    "cl": 168181,
    "og": 216,
    "team": "TSV Lindau 2",
-   "stand_quelle": "Letzte Änderung: Sa, 19.12.2026, 13:57h",
+   "stand_quelle": "Letzte Änderung: Mo, 21.12.2026, 12:37h",
    "tabelle": [],
    "spiele": [
     {
@@ -3258,7 +3258,7 @@
  ],
  "suche": {
   "verein": 488,
-  "datum": "2026-12-14",
+  "datum": "2026-12-27",
   "ligen": [
    {
     "cl": 166226,
@@ -3358,5 +3358,5 @@
    }
   ]
  },
- "abgerufen": "2026-12-21T00:53+00:00"
+ "abgerufen": "2026-12-27T01:10+00:00"
 }
